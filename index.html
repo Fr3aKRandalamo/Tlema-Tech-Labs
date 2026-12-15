@@ -5,22 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
   <title>Tlema Tech Labs | Siyabonga Tlema — Precision Repair &amp; Device Telemetry</title>
   <meta name="description" content="Tlema Tech Labs by Siyabonga Tlema. Component-level mobile &amp; electronics repair, firmware restoration, and authorized device tracking &amp; recovery." />
-  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="icon" type="image/png" href="logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Ambient Background Orbs -->
   <div class="ambient-glow ambient-cyan" aria-hidden="true"></div>
   <div class="ambient-glow ambient-violet" aria-hidden="true"></div>
 
-  <!-- Navigation -->
   <header class="navbar" id="navbar">
     <div class="container nav-inner">
       <a href="#top" class="brand" aria-label="Tlema Tech Labs Home">
-        <img src="assets/logo.png" alt="Tlema Tech Labs Emblem" class="brand-logo" />
+        <img src="logo.png" alt="Tlema Tech Labs Emblem" class="brand-logo" />
         <div class="brand-text">
           <span class="brand-title">TLEMA</span>
           <span class="brand-sub">TECH LABS</span>
@@ -42,13 +40,11 @@
     </div>
   </header>
 
-  <!-- Hero Section -->
   <main id="top">
     <section class="hero">
       <canvas id="signalCanvas" class="hero-canvas" aria-hidden="true"></canvas>
 
       <div class="container hero-grid">
-        <!-- Left Content (Sits cleanly over pure black) -->
         <div class="hero-content reveal">
           <div class="status-pill">
             <span class="pulse-dot"></span>
@@ -92,7 +88,6 @@
           </div>
         </div>
 
-        <!-- Right Portrait Container with Directional Fade into Obsidian Black -->
         <div class="hero-visual reveal">
           <div class="portrait-frame">
             <img
@@ -101,14 +96,10 @@
               alt="Siyabonga Tlema — Tlema Tech Labs"
               class="portrait-img"
             />
-            <!-- Multi-directional black fade overlays for seamless blend on mobile, tablet, and desktop -->
             <div class="fade-left" aria-hidden="true"></div>
             <div class="fade-bottom" aria-hidden="true"></div>
             <div class="fade-top" aria-hidden="true"></div>
 
-            
-
-            <!-- Floating Telemetry HUD Card -->
             <div class="hud-card">
               <div class="hud-row">
                 <span class="hud-tag">LAB ID // TTL-01</span>
@@ -122,7 +113,6 @@
       </div>
     </section>
 
-    <!-- Core Services Grid -->
     <section id="services" class="section">
       <div class="container">
         <div class="section-header reveal">
@@ -174,7 +164,6 @@
       </div>
     </section>
 
-    <!-- Interactive Telemetry Radar Section -->
     <section id="radar" class="section section-alt">
       <div class="container">
         <div class="section-header reveal">
@@ -238,7 +227,6 @@
       </div>
     </section>
 
-    <!-- Interactive Hardware X-Ray Explorer -->
     <section id="xray" class="section">
       <div class="container">
         <div class="section-header reveal">
@@ -257,7 +245,6 @@
                 <div class="chip-port">USB-C / Tristar IC</div>
               </div>
 
-              <!-- 5 Interactive Hotspots -->
               <button class="hotspot active" data-part="display" style="top: 18%; left: 26%;" aria-label="OLED Display Assembly">1</button>
               <button class="hotspot" data-part="board" style="top: 34%; left: 68%;" aria-label="Logic Board & Micro-Soldering">2</button>
               <button class="hotspot" data-part="rf" style="top: 48%; left: 30%;" aria-label="RF Baseband & Telemetry">3</button>
@@ -288,7 +275,6 @@
       </div>
     </section>
 
-    <!-- Service Intake & Ticket Builder -->
     <section id="dispatch" class="section section-alt">
       <div class="container">
         <div class="section-header reveal">
@@ -362,11 +348,10 @@ Notes     : Fill out the form to generate your dispatch summary.</pre>
     </section>
   </main>
 
-  <!-- Footer -->
   <footer class="footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <img src="assets/logo.png" alt="Tlema Tech Labs Logo" class="footer-logo" />
+        <img src="logo.png" alt="Tlema Tech Labs Logo" class="footer-logo" />
         <div>
           <strong>TLEMA TECH LABS</strong>
           <p>Founded by Siyabonga Tlema &bull; Precision Repair &amp; Authorized Device Recovery</p>
@@ -378,6 +363,6 @@ Notes     : Fill out the form to generate your dispatch summary.</pre>
     </div>
   </footer>
 
-  <script src="js/app.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
