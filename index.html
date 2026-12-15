@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Tlema Tech Labs | Siyabonga Tlema — Precision Repair &amp; Device Telemetry</title>
+  <meta name="description" content="Tlema Tech Labs by Siyabonga Tlema. Component-level mobile &amp; electronics repair, firmware restoration, and authorized device tracking &amp; recovery." />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Ambient Background Orbs -->
+  <div class="ambient-glow ambient-cyan" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-violet" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Tlema Tech Labs Home">
+        <img src="assets/logo.png" alt="Tlema Tech Labs Emblem" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-title">TLEMA</span>
+          <span class="brand-sub">TECH LABS</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#services">Services</a>
+        <a href="#radar">Live Telemetry</a>
+        <a href="#xray">Hardware X-Ray</a>
+        <a href="#dispatch" class="btn btn-sm btn-gradient">Book Service</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main id="top">
+    <section class="hero">
+      <canvas id="signalCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="container hero-grid">
+        <!-- Left Content (Sits cleanly over pure black) -->
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span>SIYABONGA TLEMA // LEAD DIAGNOSTICS &amp; RECOVERY</span>
+          </div>
+
+          <h1 class="hero-title">
+            Precision Hardware Repair.
+            <span class="gradient-text">Live Signal Recovery.</span>
+          </h1>
+
+          <p class="hero-desc">
+            Component-level smartphone and electronics restoration paired with specialized telemetry software to pinpoint, secure, and recover lost or stolen devices.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#dispatch" class="btn btn-gradient">
+              <span>Start Repair / Trace</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#radar" class="btn btn-outline">
+              <span>Test Telemetry Radar</span>
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-num text-cyan">99.2%</span>
+              <span class="stat-label">Board &amp; IC Success</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-num text-violet">&lt; 24h</span>
+              <span class="stat-label">Avg. Turnaround</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-num text-emerald">100%</span>
+              <span class="stat-label">Owner-Verified</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Portrait Container with Directional Fade into Obsidian Black -->
+        <div class="hero-visual reveal">
+          <div class="portrait-frame">
+            <img
+              id="heroPortrait"
+              src="sj_picture.jpeg"
+              alt="Siyabonga Tlema — Tlema Tech Labs"
+              class="portrait-img"
+            />
+            <!-- Multi-directional black fade overlays for seamless blend on mobile, tablet, and desktop -->
+            <div class="fade-left" aria-hidden="true"></div>
+            <div class="fade-bottom" aria-hidden="true"></div>
+            <div class="fade-top" aria-hidden="true"></div>
+
+            
+
+            <!-- Floating Telemetry HUD Card -->
+            <div class="hud-card">
+              <div class="hud-row">
+                <span class="hud-tag">LAB ID // TTL-01</span>
+                <span class="hud-live">ACTIVE</span>
+              </div>
+              <p class="hud-name">Siyabonga Tlema</p>
+              <p class="hud-role">Mobile Micro-Electronics &amp; Asset Tracking</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Services Grid -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow text-cyan">// CAPABILITIES</span>
+          <h2 class="section-title">Built for Complex Faults &amp; Missing Devices</h2>
+          <p class="section-subtitle">Combining steady-hand micro-soldering with modern tracking and firmware utilities.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="service-card card-cyan reveal">
+            <div class="card-icon icon-cyan">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+            </div>
+            <h3>Mobile &amp; Electronics Repair</h3>
+            <p>Precision screen &amp; battery replacements, charging port micro-soldering, logic board diagnostics, and liquid damage recovery across iOS &amp; Android.</p>
+            <ul class="tag-list">
+              <li>OLED / LCD</li>
+              <li>Micro-Soldering</li>
+              <li>Power IC</li>
+            </ul>
+          </article>
+
+          <article class="service-card card-violet reveal">
+            <div class="card-icon icon-violet">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/></svg>
+            </div>
+            <h3>Device Tracking &amp; Telemetry</h3>
+            <p>Specialized software-assisted location pinging, IMEI/network telemetry analysis, anti-theft hardening, and owner-authorized lost asset recovery.</p>
+            <ul class="tag-list">
+              <li>GPS / Cell Ping</li>
+              <li>Fleet &amp; Personal</li>
+              <li>Verified Ownership</li>
+            </ul>
+          </article>
+
+          <article class="service-card card-emerald reveal">
+            <div class="card-icon icon-emerald">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3>Firmware &amp; Data Restoration</h3>
+            <p>OS flashing, boot-loop rescue, partition recovery, system de-bloating, and emergency data extraction from damaged or unresponsive hardware.</p>
+            <ul class="tag-list">
+              <li>OS Flashing</li>
+              <li>Data Rescue</li>
+              <li>Diagnostics</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Telemetry Radar Section -->
+    <section id="radar" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow text-violet">// INTERACTIVE TELEMETRY LAB</span>
+          <h2 class="section-title">Live Device Tracking Simulator</h2>
+          <p class="section-subtitle">Switch signal protocols and trigger a live trace ping to preview how Tlema Tech Labs isolates missing hardware.</p>
+        </div>
+
+        <div class="radar-panel reveal">
+          <div class="radar-visual">
+            <div class="radar-circle" id="radarScope">
+              <div class="radar-ring ring-1"></div>
+              <div class="radar-ring ring-2"></div>
+              <div class="radar-ring ring-3"></div>
+              <div class="radar-crosshair-h"></div>
+              <div class="radar-crosshair-v"></div>
+              <div class="radar-sweep" id="radarSweep"></div>
+              <div class="radar-blip" id="radarBlip" style="top: 34%; left: 64%;">
+                <span class="blip-ring"></span>
+                <span class="blip-core"></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="radar-controls">
+            <div class="mode-tabs" role="tablist">
+              <button class="mode-btn active" data-mode="gps" role="tab">GPS Triangulation</button>
+              <button class="mode-btn" data-mode="imei" role="tab">IMEI / Cell Tower</button>
+              <button class="mode-btn" data-mode="mesh" role="tab">BLE / Wi-Fi Mesh</button>
+            </div>
+
+            <div class="telemetry-readout">
+              <div class="readout-row">
+                <span class="readout-key">PROTOCOL</span>
+                <span class="readout-val text-cyan" id="protoVal">GNSS + A-GPS MULTI-BAND</span>
+              </div>
+              <div class="readout-row">
+                <span class="readout-key">COORDINATES</span>
+                <span class="readout-val" id="coordVal">-26.2485° S, 27.8540° E</span>
+              </div>
+              <div class="readout-row">
+                <span class="readout-key">SIGNAL LOCK</span>
+                <span class="readout-val text-emerald" id="accVal">± 3.2m HIGH PRECISION</span>
+              </div>
+              <div class="readout-row">
+                <span class="readout-key">STATUS</span>
+                <span class="readout-val" id="statusVal">READY — AWAITING PING</span>
+              </div>
+            </div>
+
+            <button class="btn btn-gradient btn-full" id="pingBtn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+              <span>Ping Lost Device Signal</span>
+            </button>
+
+            <p class="compliance-note">
+              <strong>Compliance Policy:</strong> All tracking and recovery operations require valid proof of ownership, IMEI verification, or an official SAPS case reference.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Hardware X-Ray Explorer -->
+    <section id="xray" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow text-emerald">// COMPONENT DIAGNOSTICS</span>
+          <h2 class="section-title">Interactive Hardware X-Ray</h2>
+          <p class="section-subtitle">Tap any numbered hotspot on the device blueprint to inspect component diagnostics and turnaround times.</p>
+        </div>
+
+        <div class="xray-grid reveal">
+          <div class="phone-blueprint">
+            <div class="phone-chassis">
+              <div class="phone-notch"></div>
+              <div class="phone-board">
+                <div class="chip-cpu">SoC // CPU</div>
+                <div class="chip-battery">Li-Ion Power Cell</div>
+                <div class="chip-port">USB-C / Tristar IC</div>
+              </div>
+
+              <!-- 5 Interactive Hotspots -->
+              <button class="hotspot active" data-part="display" style="top: 18%; left: 26%;" aria-label="OLED Display Assembly">1</button>
+              <button class="hotspot" data-part="board" style="top: 34%; left: 68%;" aria-label="Logic Board & Micro-Soldering">2</button>
+              <button class="hotspot" data-part="rf" style="top: 48%; left: 30%;" aria-label="RF Baseband & Telemetry">3</button>
+              <button class="hotspot" data-part="battery" style="top: 66%; left: 56%;" aria-label="Battery & Power Management">4</button>
+              <button class="hotspot" data-part="port" style="top: 86%; left: 48%;" aria-label="Charging Port & U2 IC">5</button>
+            </div>
+          </div>
+
+          <div class="xray-details" id="xrayPanel">
+            <span class="xray-badge" id="xrayBadge">MODULE 01 // DISPLAY</span>
+            <h3 id="xrayTitle">OLED &amp; Digitizer Assembly</h3>
+            <p id="xrayDesc">Full replacement of cracked, dead-pixel, or ghost-touch AMOLED/LCD panels with TrueTone and refresh-rate calibration preserved.</p>
+
+            <div class="xray-specs">
+              <div class="spec-box">
+                <span class="spec-label">EST. TURNAROUND</span>
+                <span class="spec-value text-cyan" id="xrayTime">45 – 90 Mins</span>
+              </div>
+              <div class="spec-box">
+                <span class="spec-label">DIAGNOSTIC METHOD</span>
+                <span class="spec-value text-emerald" id="xrayMethod">Display Tester &amp; Seal Press</span>
+              </div>
+            </div>
+
+            <a href="#dispatch" class="btn btn-outline">Request This Repair</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service Intake & Ticket Builder -->
+    <section id="dispatch" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow text-cyan">// DIRECT DISPATCH</span>
+          <h2 class="section-title">Book a Repair or Device Trace</h2>
+          <p class="section-subtitle">Generate an instant lab ticket and send it straight to Siyabonga Tlema.</p>
+        </div>
+
+        <div class="dispatch-grid reveal">
+          <form class="dispatch-form" id="ticketForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="clientName">Your Name</label>
+                <input type="text" id="clientName" placeholder="e.g. Lerato Mokoena" required />
+              </div>
+              <div class="form-group">
+                <label for="serviceType">Service Category</label>
+                <select id="serviceType">
+                  <option value="Hardware / Screen Repair">Hardware / Screen Repair</option>
+                  <option value="Lost / Stolen Device Tracking">Lost / Stolen Device Tracking</option>
+                  <option value="Board Micro-Soldering / Water Damage">Board Micro-Soldering / Water Damage</option>
+                  <option value="Software / Firmware & Data Recovery">Software / Firmware &amp; Data Recovery</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="deviceModel">Device Brand &amp; Model</label>
+                <input type="text" id="deviceModel" placeholder="e.g. iPhone 14 Pro / Samsung S24" required />
+              </div>
+              <div class="form-group">
+                <label for="urgency">Priority Level</label>
+                <select id="urgency">
+                  <option value="Standard (24-48h)">Standard (24–48h)</option>
+                  <option value="Same-Day Express">Same-Day Express</option>
+                  <option value="Emergency Device Trace">Emergency Device Trace</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="issueNotes">Fault Description / Last Known Details</label>
+              <textarea id="issueNotes" rows="3" placeholder="Describe what happened or provide relevant device recovery context..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-gradient btn-full">Generate Lab Ticket</button>
+          </form>
+
+          <div class="ticket-preview">
+            <div class="ticket-header">
+              <span class="ticket-id" id="ticketCode">TTL-2026-849</span>
+              <span class="ticket-status">READY TO DISPATCH</span>
+            </div>
+            <pre class="ticket-output" id="ticketOutput">[TLEMA TECH LABS // DISPATCH TICKET]
+Ticket ID : TTL-2026-849
+Technician: Siyabonga Tlema
+Client    : Pending Input...
+Service   : Hardware / Screen Repair
+Device    : Pending Input...
+Priority  : Standard (24-48h)
+Notes     : Fill out the form to generate your dispatch summary.</pre>
+
+            <div class="ticket-actions">
+              <button type="button" class="btn btn-outline btn-sm" id="copyTicketBtn">Copy Ticket</button>
+              <a href="https://wa.me/?text=Hello%20Siyabonga%2C%20I%20would%20like%20to%20book%20a%20service%20with%20Tlema%20Tech%20Labs." target="_blank" rel="noopener" class="btn btn-emerald btn-sm" id="waSendBtn">Send via WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="Tlema Tech Labs Logo" class="footer-logo" />
+        <div>
+          <strong>TLEMA TECH LABS</strong>
+          <p>Founded by Siyabonga Tlema &bull; Precision Repair &amp; Authorized Device Recovery</p>
+        </div>
+      </div>
+      <div class="footer-meta">
+        <span>&copy; 2026 Tlema Tech Labs. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
