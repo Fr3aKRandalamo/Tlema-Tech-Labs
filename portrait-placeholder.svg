@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 960" width="800" height="960">
+  <defs>
+    <radialGradient id="bgGlow" cx="62%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#13222b"/>
+      <stop offset="48%" stop-color="#0b0c14"/>
+      <stop offset="100%" stop-color="#050507"/>
+    </radialGradient>
+    <linearGradient id="rimLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.8"/>
+    </linearGradient>
+    <linearGradient id="suitGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#14161f"/>
+      <stop offset="100%" stop-color="#050507"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="960" fill="url(#bgGlow)"/>
+
+  <!-- Subtle Tech Grid -->
+  <g stroke="#00F0FF" stroke-opacity="0.06" stroke-width="1">
+    <line x1="150" y1="0" x2="150" y2="960"/>
+    <line x1="300" y1="0" x2="300" y2="960"/>
+    <line x1="450" y1="0" x2="450" y2="960"/>
+    <line x1="600" y1="0" x2="600" y2="960"/>
+    <line x1="0" y1="200" x2="800" y2="200"/>
+    <line x1="0" y1="400" x2="800" y2="400"/>
+    <line x1="0" y1="600" x2="800" y2="600"/>
+    <line x1="0" y1="800" x2="800" y2="800"/>
+  </g>
+
+  <!-- Halo Ring -->
+  <circle cx="480" cy="360" r="210" fill="none" stroke="url(#rimLight)" stroke-width="2" stroke-dasharray="10 8" opacity="0.5"/>
+  <circle cx="480" cy="360" r="245" fill="none" stroke="#8B5CF6" stroke-width="1" opacity="0.25"/>
+
+  <!-- Stylized Dark Silhouette Portrait -->
+  <g transform="translate(80, 40)">
+    <!-- Shoulders / Tech Jacket -->
+    <path d="M160 880 C165 670, 250 580, 400 580 C550 580, 635 670, 640 880 Z" fill="url(#suitGrad)" stroke="url(#rimLight)" stroke-width="2.5"/>
+    <!-- Collar Accent -->
+    <path d="M330 585 L400 690 L470 585" fill="none" stroke="#00F0FF" stroke-width="2" opacity="0.7"/>
+    <!-- Neck -->
+    <rect x="355" y="470" width="90" height="120" rx="35" fill="#0d0f17"/>
+    <!-- Head Silhouette -->
+    <path d="M310 330 C310 230, 490 230, 490 330 L485 430 C485 495, 445 530, 400 530 C355 530, 315 495, 315 430 Z" fill="#0d0f17" stroke="url(#rimLight)" stroke-width="2.5"/>
+    <!-- Clean Fade Hairline -->
+    <path d="M312 325 C312 225, 488 225, 488 325 C470 280, 330 280, 312 325 Z" fill="#181c28"/>
+    <!-- Tech Visor / Glasses Rim -->
+    <rect x="332" y="348" width="58" height="24" rx="6" fill="none" stroke="#00F0FF" stroke-width="2" opacity="0.8"/>
+    <rect x="410" y="348" width="58" height="24" rx="6" fill="none" stroke="#8B5CF6" stroke-width="2" opacity="0.8"/>
+    <line x1="390" y1="358" x2="410" y2="358" stroke="#10B981" stroke-width="2"/>
+  </g>
+</svg>
